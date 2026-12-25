@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI+X · 工科专业数字宣传</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+<div class="bg-glow bg-glow--a"></div>
+<div class="bg-glow bg-glow--b"></div>
+<div class="bg-glow bg-glow--c"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="nav__logo" href="#top">
+    <span class="nav__mark">工</span>
+    <span class="nav__name">工科 · AI+X</span>
+  </a>
+  <nav class="nav__links">
+    <a href="#dashboard">数据看板</a>
+    <a href="#posters">视觉海报</a>
+    <a href="#video">宣传视频</a>
+    <a href="#chat">智能互动</a>
+    <a href="#declare">AI 声明</a>
+  </nav>
+  <a class="nav__cta" href="#declare">查看声明</a>
+</header>
+
+<main id="top">
+
+  <section class="hero reveal">
+    <p class="hero__eyebrow">《人工智能通识课》期末小组作业</p>
+    <h1 class="hero__title">
+      <span class="hero__line">AI + X</span>
+      <span class="hero__line hero__line--accent">工科，正在被重新定义</span>
+    </h1>
+    <p class="hero__sub">当算法走进车间、当模型接过图纸，工程师的手里多了一件新工具。<br>这是一份写给未来的工科专业名片。</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#dashboard">开始浏览</a>
+      <a class="btn btn--ghost" href="#chat">直接问 AI</a>
+    </div>
+    <div class="hero__stats">
+      <div class="hero__stat"><b data-count="5">0</b><span>大板块</span></div>
+      <div class="hero__stat"><b data-count="3">0</b><span>张主视觉</span></div>
+      <div class="hero__stat"><b data-count="1">0</b><span>个 AI 助手</span></div>
+    </div>
+  </section>
+
+  <section id="dashboard" class="section reveal">
+    <div class="section__head">
+      <span class="section__tag">01 / 数据看板</span>
+      <h2 class="section__title">用数据说话</h2>
+      <p class="section__desc">专业相关的公开数据与可视化图表，数据来源已在图表下方标注。</p>
+    </div>
+
+    <div class="cards">
+      <div class="card card--stat">
+        <span class="card__label">中国工程师规模</span>
+        <b class="card__value" data-count="2000">0</b>
+        <span class="card__unit">万人级</span>
+        <p class="card__note">中国已建成规模庞大的工程师队伍，工程师红利正成为高质量发展的关键支撑。</p>
+      </div>
+      <div class="card card--stat">
+        <span class="card__label">工学研究生毕业生</span>
+        <b class="card__value" data-count="30">0</b>
+        <span class="card__unit">万人/年</span>
+        <p class="card__note">工学类研究生毕业生规模持续处于高位，为高端制造与工程研发输送人才。</p>
+      </div>
+      <div class="card card--stat">
+        <span class="card__label">AI 渗透方向</span>
+        <b class="card__value" data-count="6">0</b>
+        <span class="card__unit">大场景</span>
+        <p class="card__note">从智能制造到智慧交通，AI 正在多个工科场景落地。</p>
+      </div>
+    </div>
+
+    <div class="chart-grid">
+      <div class="chart-box">
+        <h3 class="chart-box__title">AI 在工科中的六大落地方向</h3>
+        <canvas id="chartRadar" height="320"></canvas>
+        <p class="chart-box__src">数据来源：公开行业报告整理（示意）</p>
+      </div>
+      <div class="chart-box">
+        <h3 class="chart-box__title">工科生对 AI 工具的使用意愿（示意）</h3>
+        <canvas id="chartBar" height="320"></canvas>
+        <p class="chart-box__src">数据来源：课堂小样本调研（示意）</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="posters" class="section reveal">
+    <div class="section__head">
+      <span class="section__tag">02 / 视觉海报</span>
+      <h2 class="section__title">三张主视觉</h2>
+      <p class="section__desc">以工科专业元素为母题，呈现「AI 与工程」的不同侧面。</p>
+    </div>
+    <div class="poster-grid">
+      <figure class="poster">
+        <img src="assets/poster-1.png" alt="海报一：机械臂与神经网络" loading="lazy">
+        <figcaption>机械臂 · 神经网络</figcaption>
+      </figure>
+      <figure class="poster">
+        <img src="assets/poster-2.png" alt="海报二：芯片与电路" loading="lazy">
+        <figcaption>芯片 · 电路</figcaption>
+      </figure>
+      <figure class="poster">
+        <img src="assets/poster-3.png" alt="海报三：齿轮与数据流" loading="lazy">
+        <figcaption>齿轮 · 数据流</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="video" class="section reveal">
+    <div class="section__head">
+      <span class="section__tag">03 / 宣传视频</span>
+      <h2 class="section__title">一分钟看懂工科 AI</h2>
+      <p class="section__desc">嵌入互联网上的相关视频，供随时观看。</p>
+    </div>
+    <div class="video-wrap">
+      <iframe class="video-frame" src="https://player.bilibili.com/player.html?bvid=BV1Kj411H7Yx&page=1&high_quality=1&danmaku=0" title="大国重器中的清华人" loading="lazy" allowfullscreen scrolling="no"></iframe>
+    </div>
+    <p class="video-src">视频来源：<a href="https://www.bilibili.com/video/BV1Kj411H7Yx/" target="_blank" rel="noopener">bilibili · 大国重器中的清华人</a></p>
+  </section>
+
+  <section id="chat" class="section reveal">
+    <div class="section__head">
+      <span class="section__tag">04 / 智能互动</span>
+      <h2 class="section__title">有问题，问 AI</h2>
+      <p class="section__desc">下方是真实可用的 AI 互动答疑窗口。</p>
+    </div>
+    <div class="chat">
+      <div class="chat__log" id="chat-log" aria-live="polite"></div>
+      <form class="chat__form" id="chat-form">
+        <input class="chat__input" id="chat-input" type="text" placeholder="输入你的问题，例如：工科专业学什么？" autocomplete="off">
+        <button class="chat__send" type="submit">发送</button>
+      </form>
+      <p class="chat__hint" id="chat-hint"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer" id="declare">
+  <div class="footer__inner">
+    <h3 class="footer__title">《AI 使用声明》</h3>
+    <p class="footer__text">本网页的文案、海报、数据整理与交互界面由 AI 工具辅助生成，最终内容经小组核对与调整。页面中的视频来源于互联网公开资源，版权归原作者所有。</p>
+    <div class="footer__links">
+    <div class="footer__qr"><img src="assets/qr/qr.png" alt="访问二维码" width="96" height="96"><span>手机扫码访问</span></div>
+      <a href="pages/statement.html">AI 使用声明</a>
+      <a href="pages/prompts.html">关键提示词日志</a>
+      <a href="pages/script.html">视频脚本</a>
+    </div>
+    <p class="footer__copy">© 2026 工科 · AI+X 数字宣传 · 《人工智能通识课》期末小组作业</p>
+  </div>
+</footer>
+
+<script src="assets/js/charts.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
